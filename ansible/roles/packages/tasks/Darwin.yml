@@ -4,7 +4,6 @@
     name: "{{ item }}"
     trust: true
   loop:
-  - 1password/tap
   - hashicorp/tap
 
 - name: install packages
@@ -13,6 +12,7 @@
     name:
     - "hashicorp/tap/terraform"
     - "hashicorp/tap/packer"
+    - "coreutils"
     - "glab"
     - "gh"
     - "hugo"
@@ -22,19 +22,14 @@
     - "kubectl"
     - "tree"
     - "jq"
-    - "neofetch"
+    - "fastfetch"
     - "ripgrep"
     - "htop"
     - "gnu-tar"
     - "grype"
-    - "google-chrome"
     - "bat"
 
-- name: install cask packages
-  become: false
-  homebrew_cask:
-    name:
-    - "1password"
+# ensure /usr/local/bin exists
 
 - name: install non-brew items
   include_role:

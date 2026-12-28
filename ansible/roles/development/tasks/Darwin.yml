@@ -11,6 +11,7 @@
     - "pipx"
     - "uv"
     - "tree-sitter"
+    - "tree-sitter-cli"
     state: "present"
 
 - name: install node

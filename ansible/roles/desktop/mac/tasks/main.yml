@@ -2,6 +2,7 @@
   become: false
   homebrew_tap:
     name: "{{ item }}"
+    trust: true
   loop:
   - "koekeishiya/formulae"
   - "FelixKratz/formulae"
